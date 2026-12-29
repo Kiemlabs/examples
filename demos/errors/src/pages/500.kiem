@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>500 · Closed for repairs · Kiem</title>
+  <meta name="description" content="This shelf is temporarily unavailable. Try again later.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Error pages</a><span>Study 12 / 15</span></header>
+  <main id="main">
+    <h1>500 · Closed for repairs</h1>
+    <p class="lead">This shelf is temporarily unavailable. Try again later.</p>
+    <a href="/">← Return to the index</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/errors">View source ↗</a></footer>
+</body>
+</html>

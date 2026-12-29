@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set a line of type · Kiem</title>
+  <meta name="description" content="Choose a composing stick, arrange a short line and print one proof on the tabletop press.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Zero JS</a><span>Study 14 / 15</span></header>
+  <main id="main">
+    <h1>Set a line of type</h1>
+    <p class="lead">Choose a composing stick, arrange a short line and print one proof on the tabletop press.</p>
+    <a href="/">← Programme</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/zero-js">View source ↗</a></footer>
+</body>
+</html>

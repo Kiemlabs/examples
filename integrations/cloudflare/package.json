@@ -1,0 +1,21 @@
+{
+  "name": "kiem-example-cloudflare",
+  "private": true,
+  "description": "Read a tide note from a Worker with an optional KV binding.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node --test test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "kiem-example-headless-cms",
+  "private": true,
+  "description": "Build a static journal from a fixture or a remote JSON feed.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check --static",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node --test test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+<Frame data-bind-title="city">
+  <p>{{ zone }}</p>
+  <p class="reading"><time data-bind-datetime="stamp">{{ time }}</time></p>
+  <p>{{ day }}</p>
+  <nav class="row"><a class="go" data-bind-href="refresh">Refresh</a><a href="/">Pick another city</a></nav>
+</Frame>

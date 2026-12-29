@@ -1,0 +1,5 @@
+<Frame title="Surf report">
+  <p>Field notes from two imaginary surf breaks. Pick a station to read its latest bulletin.</p>
+  <nav class="row"><a class="go" href="/station/?id=pier">East Pier</a><a href="/station/?id=bay">Shell Bay</a></nav>
+  <p><small>Fictional data for demonstration only</small></p>
+</Frame>

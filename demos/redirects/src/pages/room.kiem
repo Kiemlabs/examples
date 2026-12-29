@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The reading room · Kiem</title>
+  <meta name="description" content="Both former addresses lead here. Check the path and the query in your address bar.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Redirects</a><span>Study 11 / 15</span></header>
+  <main id="main">
+    <h1>The reading room</h1>
+    <p class="lead">Both former addresses lead here. Check the path and the query in your address bar.</p>
+    <a href="/">← Try another route</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/redirects">View source ↗</a></footer>
+</body>
+</html>

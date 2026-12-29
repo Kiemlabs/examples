@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-api",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Read the price list as JSON or submit a quantity to get a quote in cents. Try a number above 50.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

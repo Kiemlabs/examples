@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.title }} · Breakwater</title>
+    <meta name="description" content="Read a tide note from a Worker with an optional KV binding.">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header><a href="/"><i aria-hidden="true"></i>Breakwater</a><span>KIEM / 02</span></header>
+    <main>
+      <section>
+        <p class="label">Cloudflare Workers</p>
+        <h1>{{ props.title }}</h1>
+        <slot />
+      </section>
+      <figure aria-hidden="true"><img src="/print.svg" width="520" height="600" alt=""></figure>
+    </main>
+    <footer><span>Workers runtime</span><a href="https://kiem.build/">Built with Kiem ↗</a></footer>
+  </body>
+</html>

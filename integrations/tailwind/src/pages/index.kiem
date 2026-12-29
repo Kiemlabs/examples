@@ -1,0 +1,17 @@
+<Frame title="Colour studies">
+  <p>Three inks for a risograph poster. Open a strip for the colour value and its Tailwind class.</p>
+  <div class="mt-8 grid gap-2 sm:grid-cols-3">
+    <details class="m-0 rounded-xl border-0 bg-mulberry p-4 text-white" open>
+      <summary class="min-h-24">Mulberry</summary>
+      <p class="font-mono text-sm">#502467<br>bg-mulberry</p>
+    </details>
+    <details class="m-0 rounded-xl border-0 bg-blush p-4 text-mulberry">
+      <summary class="min-h-24">Blush</summary>
+      <p class="font-mono text-sm">#FFD0E1<br>bg-blush</p>
+    </details>
+    <details class="m-0 rounded-xl border-0 bg-lilac p-4 text-mulberry">
+      <summary class="min-h-24">Lilac</summary>
+      <p class="font-mono text-sm">#D5C8F6<br>bg-lilac</p>
+    </details>
+  </div>
+</Frame>

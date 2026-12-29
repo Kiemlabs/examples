@@ -1,0 +1,8 @@
+*
+!package.json
+!package-lock.json
+!kiem.config.json
+!src/
+!src/**
+!public/
+!public/**

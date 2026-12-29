@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes from the bindery · Kiem</title>
+  <meta name="description" content="Read a pair of workshop notes. The list and the detail pages come from one folder of Markdown files.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Content</a><span>Study 08 / 15</span></header>
+  <main id="main">
+    <h1>Notes from the bindery</h1>
+    <p class="lead">Read a pair of workshop notes. The list and the detail pages come from one folder of Markdown files.</p>
+    <ul class="sheet"><li data-each="note of notes"><a data-bind-href="note.href">{{ note.title }}</a></li></ul>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/content">View source ↗</a></footer>
+</body>
+</html>

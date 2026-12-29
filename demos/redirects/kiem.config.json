@@ -1,0 +1,16 @@
+{
+  "node": true,
+  "trailingSlash": "always",
+  "redirects": [
+    {
+      "from": "/library",
+      "to": "/room/",
+      "status": 301
+    },
+    {
+      "from": "/pop-up",
+      "to": "/room/",
+      "status": 302
+    }
+  ]
+}

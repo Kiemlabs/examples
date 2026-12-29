@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-i18n",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Switch languages on a detail page. Each translation has its own public path. One walk exists only in Dutch.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

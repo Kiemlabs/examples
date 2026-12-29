@@ -1,0 +1,4 @@
+<Frame title="Your estimate">
+  <Receipt data-bind-length="side" data-bind-amount="cost" />
+  <a href="/">Price another frame</a>
+</Frame>

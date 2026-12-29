@@ -1,0 +1,12 @@
+<Frame title="Record archive">
+  <p>Search six records from a fictional listening library. Try an artist or a title.</p>
+  <form action="/" method="get" role="search">
+    <label for="q">Find a record</label>
+    <div class="row"><input id="q" name="q" type="search" data-bind-value="query" placeholder="Halo" maxlength="70"><button>Search</button></div>
+  </form>
+  <p data-if="empty" class="block">No matching records. <a href="/">Reset search</a></p>
+  <ul>
+    <li class="row" data-each="record of matches"><span><strong>{{ record.title }}</strong> · {{ record.artist }}</span><small>{{ record.year }}</small></li>
+  </ul>
+  <a data-if="filtered" href="/">View all six</a>
+</Frame>

@@ -1,0 +1,21 @@
+{
+  "name": "kiem-example-vercel",
+  "private": true,
+  "description": "Publish a static type specimen with two print styles and a custom 404.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check --static",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node --test test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  },
+  "license": "MIT"
+}

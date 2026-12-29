@@ -1,0 +1,5 @@
+<Frame title="Serif">
+  <p class="sample serif">Quiet rivers reflect a restless sky.</p>
+  <p><small>Georgia · italic</small></p>
+  <nav class="row"><a href="/">Start over</a><a href="/sans/">Compare sans</a></nav>
+</Frame>

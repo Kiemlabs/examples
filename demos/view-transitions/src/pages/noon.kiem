@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noon · Kiem</title>
+  <meta name="description" content="The sun climbs above the fields.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / View transitions</a><span>Study 02 / 15</span></header>
+  <main id="main">
+    <h1>Noon</h1>
+    <p class="lead">The sun climbs above the fields.</p>
+    <div class="print noon" role="img" aria-label="Noon over rolling hills"></div>
+    <p><a href="/">← All three works</a></p>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/view-transitions">View source ↗</a></footer>
+</body>
+</html>

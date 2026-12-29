@@ -1,0 +1,8 @@
+<Frame title="Frame builder">
+  <p>Estimate the price of a square oak frame. The workshop charges €12 plus €0.50 per centimetre of perimeter.</p>
+  <form action="/estimate/" method="get">
+    <label for="side">Side length in centimetres</label>
+    <div class="row"><input id="side" name="side" type="number" min="10" max="90" value="30" step="1" required><button>Get a price</button></div>
+  </form>
+  <p><small>Whole centimetres · 10 to 90</small></p>
+</Frame>

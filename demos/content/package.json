@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-content",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Read a pair of workshop notes. The list and the detail pages come from one folder of Markdown files.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

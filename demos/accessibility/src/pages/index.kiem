@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan a quiet visit · Kiem</title>
+  <meta name="description" content="Use Tab, Shift + Tab, Space and Enter to explore opening times and select a visit. Try the skip link and zoom to 200%.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <a class="skip" href="#main">Skip to visit planner</a>
+  <header><a href="/">Kiem / Accessibility</a><span>Study 13 / 15</span></header>
+  <main id="main">
+    <h1>Plan a quiet visit</h1>
+    <p class="lead">Use Tab, Shift + Tab, Space and Enter to explore opening times and select a visit. Try the skip link and zoom to 200%.</p>
+    <details data-motion="expand"><summary>When is the room quiet?</summary>
+      <p>Our first two sessions have fewer visitors. You may bring your own headphones.</p>
+    </details>
+    <button type="button" popovertarget="route">Step-free entrance</button>
+    <p id="route" popover>Use the riverside entrance. The lift is to your left. Press Escape to close.</p>
+    <form class="sheet" method="get" action="/visit/">
+      <fieldset>
+        <legend>Pick a session (required)</legend>
+        <label><input type="radio" name="time" value="09" required> 09:00 · Quiet</label>
+        <label><input type="radio" name="time" value="10" required> 10:00 · Quiet</label>
+        <label><input type="radio" name="time" value="11" required> 11:00 · Standard</label>
+      </fieldset>
+      <button>Review visit</button>
+    </form>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/accessibility">View source ↗</a></footer>
+</body>
+</html>

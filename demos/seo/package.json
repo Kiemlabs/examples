@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-seo",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Inspect the canonical link, Open Graph card, structured data and sitemap for this one exhibition.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

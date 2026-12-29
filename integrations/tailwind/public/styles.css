@@ -1,0 +1,28 @@
+* { box-sizing: border-box }
+:root { --ink: #502467; --accent: #ffd0e1; --paper: #fcfaf4; --rule: color-mix(in srgb, var(--ink) 24%, transparent) }
+body { margin: auto; width: min(90%, 1190px); min-height: 100svh; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); font: 1.08rem/1.5 system-ui, sans-serif }
+header, footer { display: flex; justify-content: space-between; align-items: center; gap: .75rem; flex-wrap: wrap }
+header { padding: 1.25rem 0; border-bottom: 1px solid var(--ink) }
+a { color: inherit; text-underline-offset: .25em }
+a:hover { text-decoration-thickness: 2px }
+header a { display: flex; align-items: center; font-size: 1.35rem; letter-spacing: -.05em; font-weight: 750; text-decoration: none }
+i { width: 1.05em; height: 1.05em; border-radius: 50%; display: block; margin-right: .4em; border: .22em solid currentColor; box-shadow: inset -.25em 0 currentColor }
+header span, .label, footer { font: 600 .78rem/1.5 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .075em }
+main { flex: 1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 7%; align-items: center; padding: clamp(2.5rem,5vw,5rem) 0 }
+section { min-width: 0; overflow-wrap: anywhere }
+h1, p { margin: 0 }
+h1 { margin: .25em 0; font: 500 clamp(3.2rem,6.6vw,5.75rem)/.98 Georgia, serif; letter-spacing: -.065em; text-wrap: balance }
+p { max-width: 48ch; text-wrap: pretty }
+p + p, p + a { display: block; margin-top: 1rem }
+figure { margin: 0 }
+img { display: block; width: 100%; height: auto }
+footer { border-top: 1px solid var(--ink); padding: 1.5rem 0 }
+:focus-visible { outline: 3px dashed var(--ink); outline-offset: 4px }
+summary { font-weight: bold; cursor: pointer }
+summary + p { margin-top: .5rem }
+@media (max-width: 760px) {
+  main { display: flex; flex-direction: column; align-items: stretch; gap: 2rem }
+  figure { width: 100%; max-width: 30rem; align-self: center }
+  h1 { font-size: clamp(2.75rem,13vw,4.5rem) }
+  body { font-size: 1rem }
+}

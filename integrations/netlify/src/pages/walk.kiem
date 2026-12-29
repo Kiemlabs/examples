@@ -1,0 +1,16 @@
+<Frame title="Canal stops">
+  <p>Start at the lock. Open a stop to read its story.</p>
+  <details open>
+    <summary>01 · The lock house</summary>
+    <p>A brass ruler on the wall records sixty winters of high water.</p>
+  </details>
+  <details>
+    <summary>02 · The paper mill</summary>
+    <p>Look up at the half-moon windows. They shed an even light on the drying racks.</p>
+  </details>
+  <details>
+    <summary>03 · Juniper bridge</summary>
+    <p>In the sheltered arch beneath the bridge, the kettle is always on.</p>
+  </details>
+  <a href="/">Return to the start</a>
+</Frame>

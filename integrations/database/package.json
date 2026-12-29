@@ -1,0 +1,22 @@
+{
+  "name": "kiem-example-database",
+  "private": true,
+  "description": "Search a small music catalogue with parameterised SQLite queries on Node.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node --test test.mjs",
+    "start": "node dist/server.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  },
+  "license": "MIT"
+}

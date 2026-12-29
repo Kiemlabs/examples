@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-state",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Pick a workspace, filter by format and adjust your visit. Reload to reset the controls.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.title }} · Clockroom</title>
+    <meta name="description" content="Compare the time in three cities on a request-rendered clock.">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header><a href="/"><i aria-hidden="true"></i>Clockroom</a><span>KIEM / 01</span></header>
+    <main>
+      <section>
+        <p class="label">Node.js</p>
+        <h1>{{ props.title }}</h1>
+        <slot />
+      </section>
+      <figure aria-hidden="true"><img src="/print.svg" width="520" height="600" alt=""></figure>
+    </main>
+    <footer><span>Node server</span><a href="https://kiem.build/">Built with Kiem ↗</a></footer>
+  </body>
+</html>

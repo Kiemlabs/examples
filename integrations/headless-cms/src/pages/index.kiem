@@ -1,0 +1,8 @@
+<Frame title="Studio notes">
+  <p>Dispatches from a small print workshop. Select a note to read the full entry.</p>
+  <details data-each="note of notes">
+    <summary>{{ note.title }}</summary>
+    <p>{{ note.text }}</p>
+  </details>
+  <p class="block"><small>{{ origin }} · {{ total }} notes</small></p>
+</Frame>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · Missing shelf · Kiem</title>
+  <meta name="description" content="We could not find this shelf. Try the index.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Error pages</a><span>Study 12 / 15</span></header>
+  <main id="main">
+    <h1>404 · Missing shelf</h1>
+    <p class="lead">We could not find this shelf. Try the index.</p>
+    <a href="/">← Return to the index</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/errors">View source ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An evening of type · Kiem</title>
+  <meta name="description" content="Explore the programme, inspect a room and navigate to a workshop. Every interaction here is native HTML.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Zero JS</a><span>Study 14 / 15</span></header>
+  <main id="main">
+    <h1>An evening of type</h1>
+    <p class="lead">Explore the programme, inspect a room and navigate to a workshop. Every interaction here is native HTML.</p>
+    <p><button type="button" popovertarget="room">Find the studio</button></p>
+    <div id="room" popover><strong>Press room B</strong><p>Enter via the courtyard and follow the blue line.</p></div>
+    <details name="program" open>
+      <summary>18:30 · Set a line of type</summary><p>Build your name in metal letters.</p><a href="/press/">Workshop details →</a>
+    </details>
+    <details name="program">
+      <summary>20:00 · Trade a print</summary><p>Bring one impression to exchange with a fellow printer. Paper is provided.</p>
+    </details>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/zero-js">View source ↗</a></footer>
+</body>
+</html>

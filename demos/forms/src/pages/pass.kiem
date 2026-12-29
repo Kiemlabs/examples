@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your reading pass · Kiem</title>
+  <meta name="description" content="Print this page to keep your sample pass.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Forms</a><span>Study 03 / 15</span></header>
+  <main id="main">
+    <h1>Your reading pass</h1>
+    <p class="lead">Print this page to keep your sample pass.</p>
+    <p class="sheet">Reading room · Table 12<br>Seats · <strong>{{ seats }}</strong></p><a href="/">Make another</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/forms">View source ↗</a></footer>
+</body>
+</html>

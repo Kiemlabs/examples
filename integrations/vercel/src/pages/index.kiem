@@ -1,0 +1,4 @@
+<Frame title="A type sampler">
+  <p>One sentence, two faces. Choose a type specimen, then print it on your favourite paper.</p>
+  <nav class="row"><a class="go" href="/serif/">Serif edition</a><a href="/sans/">Sans edition</a></nav>
+</Frame>

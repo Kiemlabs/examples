@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A planned outage · Kiem</title>
+  <meta name="description" content="Open a missing shelf or deliberately fail a request. Each path returns a custom HTML page with the original error status.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Error pages</a><span>Study 12 / 15</span></header>
+  <main id="main">
+    <h1>A planned outage</h1>
+    <p class="lead">Open a missing shelf or deliberately fail a request. Each path returns a custom HTML page with the original error status.</p>
+    <div class="grid">
+      <a class="button" href="/try/?case=missing">Try 404 · Missing shelf</a>
+      <a class="button" href="/outage/">Try 500 · Failed request</a>
+    </div>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/errors">View source ↗</a></footer>
+</body>
+</html>

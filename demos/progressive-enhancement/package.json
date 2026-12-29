@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-progressive-enhancement",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Search with JavaScript off, then turn it on. The server still owns matching, while the enhanced form updates results in place.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

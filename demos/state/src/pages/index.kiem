@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set your studio hours · Kiem</title>
+  <meta name="description" content="Pick a workspace, filter by format and adjust your visit. Reload to reset the controls.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Local state</a><span>Study 05 / 15</span></header>
+  <main id="main">
+    <h1>Set your studio hours</h1>
+    <p class="lead">Pick a workspace, filter by format and adjust your visit. Reload to reset the controls.</p>
+    <section class="sheet" data-state='{"hours":2,"room":"Print","proof":true}'>
+      <div class="row">
+        <label>Studio
+          <select data-model="room"><option>Print</option><option>Photo</option></select>
+        </label>
+        <label>Hours <input type="range" min="1" max="4" value="2" data-model="hours"></label>
+      </div>
+      <div aria-live="polite">
+        <p class="result"><span data-value="room">Print</span> · <output data-value="hours">2</output> h</p>
+        <p data-show='room === "Print"'>Press 03 · Water-based ink only.</p>
+        <p data-show='room === "Photo"'>Darkroom 02 · Bring your negatives.</p>
+        <p data-show="proof">A proof is included.</p>
+        <p data-show="!proof">No proof requested.</p>
+      </div>
+      <button type="button" data-on-click="proof = !proof">Toggle proof</button>
+      <button type="button" data-on-click="hours = 2">Reset hours</button>
+    </section>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/state">View source ↗</a></footer>
+</body>
+</html>

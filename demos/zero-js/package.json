@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-zero-js",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Explore the programme, inspect a room and navigate to a workshop. Every interaction here is native HTML.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

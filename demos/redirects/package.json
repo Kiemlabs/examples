@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-redirects",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Trace two older URLs to the current reading room. Compare permanent and temporary moves in your network panel.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

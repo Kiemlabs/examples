@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A responsive print · Kiem</title>
+  <meta name="description" content="Resize the window and inspect the chosen image URL in your browser. A narrow portrait crop gives way to a wide landscape.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Images</a><span>Study 09 / 15</span></header>
+  <main id="main">
+    <h1>A responsive print</h1>
+    <p class="lead">Resize the window and inspect the chosen image URL in your browser. A narrow portrait crop gives way to a wide landscape.</p>
+    <figure class="plate">
+      <picture>
+        <source media="(max-width:36rem)" srcset="/portrait.svg" width="450" height="600">
+        <img src="/wide.svg" srcset="/small.svg 600w, /wide.svg 1200w" sizes="(max-width:70rem) 90vw, 60rem" width="1200" height="800" fetchpriority="high" alt="Apricot sun rising above green hills">
+      </picture>
+      <figcaption>01 · First light / eager</figcaption>
+    </figure>
+    <figure>
+      <img src="/night.svg" width="900" height="600" loading="lazy" decoding="async" alt="The same valley under a violet night sky">
+      <figcaption>02 · Last light / lazy</figcaption>
+    </figure>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/images">View source ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.title }} · Format</title>
+    <meta name="description" content="Test a frame quote from the pricing function through to the HTTP response.">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header><a href="/"><i aria-hidden="true"></i>Format</a><span>KIEM / 09</span></header>
+    <main>
+      <section>
+        <p class="label">Node test runner</p>
+        <h1>{{ props.title }}</h1>
+        <slot />
+      </section>
+      <figure aria-hidden="true"><img src="/print.svg" width="520" height="600" alt=""></figure>
+    </main>
+    <footer><span>Node server</span><a href="https://kiem.build/">Built with Kiem ↗</a></footer>
+  </body>
+</html>

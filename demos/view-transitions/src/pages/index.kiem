@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three times a day · Kiem</title>
+  <meta name="description" content="Open a print, then use Back. Follow the same landscape from the small frame into the large one.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / View transitions</a><span>Study 02 / 15</span></header>
+  <main id="main">
+    <h1>Three times a day</h1>
+    <p class="lead">Open a print, then use Back. Follow the same landscape from the small frame into the large one.</p>
+    <div class="grid">
+      <a href="/dawn/"><div class="print dawn"></div>Dawn ↗</a>
+      <a href="/noon/"><div class="print noon"></div>Noon ↗</a>
+      <a href="/dusk/"><div class="print dusk"></div>Dusk ↗</a>
+    </div>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/view-transitions">View source ↗</a></footer>
+</body>
+</html>

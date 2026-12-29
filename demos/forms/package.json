@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-forms",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Choose up to four seats. Try five to see a server error, then send a valid request. No seat is reserved.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

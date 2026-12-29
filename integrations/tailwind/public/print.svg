@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 600" fill="#502467">
+  <rect width="520" height="600" fill="#ffd0e1"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(0 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(30 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(60 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(90 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(120 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(150 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(180 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(210 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(240 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(270 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(300 260 300)"/>
+  <path d="M260 309c-118 -99 -35 -254 0 -217c67 72 22 163 0 217z" transform="rotate(330 260 300)"/><circle cx="260" cy="300" r="54" fill="#ffd0e1"/>
+</svg>

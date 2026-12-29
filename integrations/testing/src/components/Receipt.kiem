@@ -1,0 +1,4 @@
+<article>
+  <h2>Oak frame · {{ props.length }} × {{ props.length }} cm</h2>
+  <p>Estimated total <strong>{{ props.amount }}</strong></p>
+</article>

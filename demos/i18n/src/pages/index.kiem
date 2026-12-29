@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a walk · Kiem</title>
+  <meta name="description" content="Switch languages on a detail page. Each translation has its own public path. One walk exists only in Dutch.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Languages</a><span>Study 07 / 15</span></header>
+  <main id="main">
+    <h1>Choose a walk</h1>
+    <p class="lead">Switch languages on a detail page. Each translation has its own public path. One walk exists only in Dutch.</p>
+    <nav class="sheet" aria-label="Walks">
+      <h2>Ghent</h2>
+      <a lang="nl" href="/nl/gent/">Gent</a> · <a lang="fr" href="/fr/gand/">Gand</a> · <a href="/en/ghent/">Ghent</a>
+      <h2>Bruges</h2>
+      <a lang="nl" href="/nl/brugge/">Brugge</a> · Dutch only
+    </nav>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/i18n">View source ↗</a></footer>
+</body>
+</html>

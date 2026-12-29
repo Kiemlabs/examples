@@ -1,0 +1,23 @@
+{
+  "name": "kiem-example-mcp",
+  "private": true,
+  "description": "Search Kiem docs and retrieve one section at the same revision.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node --test test.mjs",
+    "start": "node dist/server.mjs",
+    "lookup": "node lookup.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  },
+  "license": "MIT"
+}

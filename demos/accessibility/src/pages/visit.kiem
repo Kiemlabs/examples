@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Session selected · Kiem</title>
+  <meta name="description" content="Your choice is in the address bar. No booking was made.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Accessibility</a><span>Study 13 / 15</span></header>
+  <main id="main">
+    <h1>Session selected</h1>
+    <p class="lead">Your choice is in the address bar. No booking was made.</p>
+    <a href="/">← Change session</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/accessibility">View source ↗</a></footer>
+</body>
+</html>

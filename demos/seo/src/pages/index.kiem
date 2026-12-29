@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The paper archive · Kiem</title>
+  <meta name="description" content="Inspect the canonical link, Open Graph card, structured data and sitemap for this one exhibition.">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="canonical" href="https://paper.example/">
+  <meta property="og:url" content="https://paper.example/">
+  <meta property="og:title" content="The paper archive">
+  <meta property="og:description" content="A collection of landscapes cut from paper.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://paper.example/card.svg">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"CollectionPage","name":"The paper archive","url":"https://paper.example/"}
+  </script>
+</head>
+<body>
+  <header><a href="/">Kiem / Search & sharing</a><span>Study 10 / 15</span></header>
+  <main id="main">
+    <h1>The paper archive</h1>
+    <p class="lead">Inspect the canonical link, Open Graph card, structured data and sitemap for this one exhibition.</p>
+    <figure><img src="/card.svg" width="1200" height="800" alt="A cut-paper sunrise above three rolling hills">
+      <figcaption>Layer study No. 7 · Coloured paper</figcaption>
+    </figure>
+    <details><summary>Inspect this page</summary><p>Open the HTML source to see a CollectionPage, then compare its URL with the <a href="/sitemap.xml">sitemap</a>.</p></details>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/seo">View source ↗</a></footer>
+</body>
+</html>

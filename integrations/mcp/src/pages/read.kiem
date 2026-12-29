@@ -1,0 +1,12 @@
+<Frame title="Lookup trace">
+  <article>
+    <h2>01 · search_docs</h2>
+    <p>Query <code>{{ query }}</code> matched <code>{{ id }}</code>.</p>
+  </article>
+  <article>
+    <h2>02 · get_docs</h2>
+    <p>Version {{ version }} · Revision {{ revision }}</p>
+    <pre>{{ markdown }}</pre>
+  </article>
+  <a href="/">Look up another section</a>
+</Frame>

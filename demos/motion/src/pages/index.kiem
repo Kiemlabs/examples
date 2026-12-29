@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A changing horizon · Kiem</title>
+  <meta name="description" content="Scroll down slowly, then reverse direction. Watch the line at the top and the three landscapes below.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Motion</a><span>Study 01 / 15</span></header>
+  <main id="main">
+    <h1>A changing horizon</h1>
+    <p class="lead">Scroll down slowly, then reverse direction. Watch the line at the top and the three landscapes below.</p>
+    <div data-scroll="progress" aria-hidden="true"></div>
+    <figure class="study">
+      <div class="print dawn" data-scroll="fade-up" role="img" aria-label="Dawn over rolling hills"></div>
+      <figcaption class="row">Dawn <code>data-scroll="fade-up"</code></figcaption>
+    </figure>
+    <figure class="study">
+      <div class="print noon" data-scroll="zoom-in" role="img" aria-label="Noon over rolling hills"></div>
+      <figcaption class="row">Noon <code>data-scroll="zoom-in"</code></figcaption>
+    </figure>
+    <figure class="study">
+      <div class="print dusk" data-reveal="fade-up" role="img" aria-label="Dusk over rolling hills"></div>
+      <figcaption class="row">Dusk <code>data-reveal="fade-up"</code></figcaption>
+    </figure>
+    <details data-motion="expand"><summary>Why are some prints still?</summary>
+      <p>Reduced motion and older browsers keep the prints visible. Only the last one uses the experimental one-shot trigger.</p>
+    </details>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/motion">View source ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+<Frame title="Local time">
+  <p>Pick a city. The Node server takes a fresh reading each time you open the clock.</p>
+  <nav class="row"><a class="go" href="/clock/?city=ghent">Ghent</a><a href="/clock/?city=singapore">Singapore</a><a href="/clock/?city=montreal">Montréal</a></nav>
+</Frame>

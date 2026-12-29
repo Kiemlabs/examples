@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make a reading pass · Kiem</title>
+  <meta name="description" content="Choose up to four seats. Try five to see a server error, then send a valid request. No seat is reserved.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Forms</a><span>Study 03 / 15</span></header>
+  <main id="main">
+    <h1>Make a reading pass</h1>
+    <p class="lead">Choose up to four seats. Try five to see a server error, then send a valid request. No seat is reserved.</p>
+    <form class="sheet" method="post" action="/">
+      <label>Seats (1–4)
+        <input type="text" inputmode="numeric" name="seats" value="2" required maxlength="2">
+      </label>
+      <button>Make pass →</button>
+    </form>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/forms">View source ↗</a></footer>
+</body>
+</html>

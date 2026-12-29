@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workshop notes · Kiem</title>
+  <meta name="description" content="{{ title }}">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Content</a><span>Study 08 / 15</span></header>
+  <main id="main">
+    <h1>Workshop notes</h1>
+    <p class="lead">{{ title }}</p>
+    <article class="sheet" data-markdown="html"></article>
+    <a href="/">← All notes</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/content">View source ↗</a></footer>
+</body>
+</html>

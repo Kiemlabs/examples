@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Follow the move · Kiem</title>
+  <meta name="description" content="Trace two older URLs to the current reading room. Each button first opens a sample bookmark through /try/. Compare permanent and temporary moves in your network panel.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Redirects</a><span>Study 11 / 15</span></header>
+  <main id="main">
+    <h1>Follow the move</h1>
+    <p class="lead">Trace two older URLs to the current reading room. Compare permanent and temporary moves in your network panel.</p>
+    <div class="grid">
+      <a class="sheet" href="/try/?case=permanent">Permanent · 301<br>/library?from=map →</a>
+      <a class="sheet" href="/try/?case=temporary">Temporary · 302<br>/pop-up →</a>
+    </div>
+    <a href="/room/">Canonical destination →</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/redirects">View source ↗</a></footer>
+</body>
+</html>

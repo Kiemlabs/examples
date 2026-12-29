@@ -1,0 +1,7 @@
+<Frame title="Print queue">
+  <p>A two-colour screen print costs €8 per sheet, plus €24 for the setup. Estimate a run of 1–500 sheets.</p>
+  <form action="/quote/" method="get">
+    <label for="count">Number of sheets</label>
+    <div class="row"><input id="count" type="number" name="count" min="1" max="500" required value="12"><button>Quote run</button></div>
+  </form>
+</Frame>

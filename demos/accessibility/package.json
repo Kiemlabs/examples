@@ -1,0 +1,21 @@
+{
+  "name": "kiem-demo-accessibility",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Use Tab, Shift + Tab, Space and Enter to explore opening times and select a visit. Try the skip link and zoom to 200%.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "test": "kiem build && node test.mjs"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

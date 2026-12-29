@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.title }} · Letterpress</title>
+    <meta name="description" content="Publish a static type specimen with two print styles and a custom 404.">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header><a href="/"><i aria-hidden="true"></i>Letterpress</a><span>KIEM / 03</span></header>
+    <main>
+      <section>
+        <p class="label">Vercel</p>
+        <h1>{{ props.title }}</h1>
+        <slot />
+      </section>
+      <figure aria-hidden="true"><img src="/print.svg" width="520" height="600" alt=""></figure>
+    </main>
+    <footer><span>Static HTML</span><a href="https://kiem.build/">Built with Kiem ↗</a></footer>
+  </body>
+</html>

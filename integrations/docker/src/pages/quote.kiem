@@ -1,0 +1,4 @@
+<Frame data-bind-title="total">
+  <p>Print run of {{ count }} at €8 per sheet, including a €24 setup fee. This is a sample estimate.</p>
+  <a href="/">Change quantity</a>
+</Frame>

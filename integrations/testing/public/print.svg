@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 600" fill="#2b4539">
+  <rect width="520" height="600" fill="#d9ec94"/>
+  <path d="M46 85h428v430h-428z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(0 260 300)"/>
+  <path d="M64 104h392v392h-392z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(3 260 300)"/>
+  <path d="M82 123h356v354h-356z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(6 260 300)"/>
+  <path d="M100 142h320v316h-320z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(9 260 300)"/>
+  <path d="M118 161h284v278h-284z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(12 260 300)"/>
+  <path d="M136 180h248v240h-248z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(15 260 300)"/>
+  <path d="M154 199h212v202h-212z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(18 260 300)"/>
+  <path d="M172 218h176v164h-176z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(21 260 300)"/>
+  <path d="M190 237h140v126h-140z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(24 260 300)"/>
+  <path d="M208 256h104v88h-104z" fill="none" stroke="#2b4539" stroke-width="4" transform="rotate(27 260 300)"/>
+</svg>

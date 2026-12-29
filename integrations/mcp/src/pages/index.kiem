@@ -1,0 +1,5 @@
+<Frame title="Look it up">
+  <p>Pick a subject to follow two MCP calls. The search result pins the document to one version and revision.</p>
+  <nav class="row"><a class="go" href="/read/?query=data-show">Visibility</a><a href="/read/?query=motion">Motion</a></nav>
+  <p><small>Offline fixture · No network calls</small></p>
+</Frame>

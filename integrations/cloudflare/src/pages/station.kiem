@@ -1,0 +1,5 @@
+<Frame data-bind-title="name">
+  <p>{{ note }}</p>
+  <p><small>{{ origin }} · Fictional data</small></p>
+  <a class="go" href="/">Another station</a>
+</Frame>

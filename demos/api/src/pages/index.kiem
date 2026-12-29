@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Print room quotes · Kiem</title>
+  <meta name="description" content="Read the price list as JSON or submit a quantity to get a quote in cents. Try a number above 50.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / API</a><span>Study 04 / 15</span></header>
+  <main id="main">
+    <h1>Print room quotes</h1>
+    <p class="lead">Read the price list as JSON or submit a quantity to get a quote in cents. Try a number above 50.</p>
+    <p><a href="/api/quote/">GET /api/quote/ ↗</a></p>
+    <form class="sheet" method="post" action="/api/quote/">
+      <label>Copies (1–50)<input type="number" name="copies" value="10" required></label>
+      <button>POST · Get JSON</button>
+    </form>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/api">View source ↗</a></footer>
+</body>
+</html>

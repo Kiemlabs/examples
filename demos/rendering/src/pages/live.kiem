@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A fresh timestamp · Kiem</title>
+  <meta name="description" content="Compare a timestamp fixed during the build with one generated for each request. Both show UTC.">
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+  <header><a href="/">Kiem / Rendering</a><span>Study 06 / 15</span></header>
+  <main id="main">
+    <h1>A fresh timestamp</h1>
+    <p class="lead">Compare a timestamp fixed during the build with one generated for each request. Both show UTC.</p>
+    <section class="sheet"><h2>Request time</h2><time>{{ stamp }}</time></section>
+    <a href="/">See the build clock →</a>
+  </main>
+  <footer><a href="#main">↑ Top</a><a href="https://github.com/Kiemlabs/examples/tree/main/demos/rendering">View source ↗</a></footer>
+</body>
+</html>
