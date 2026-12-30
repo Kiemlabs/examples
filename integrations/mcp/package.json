@@ -17,8 +17,8 @@
     "lookup": "node lookup.mjs"
   },
   "devDependencies": {
-    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.10",
-    "@kiemlabs/node": "0.0.1-alpha.10"
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.11",
+    "@kiemlabs/node": "0.0.1-alpha.11"
   },
   "license": "MIT"
 }
