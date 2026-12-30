@@ -16,6 +16,6 @@
     "test": "kiem build && node test.mjs"
   },
   "devDependencies": {
-    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.11"
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.12"
   }
 }
